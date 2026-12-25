@@ -230,9 +230,9 @@ canvas#bg{position:absolute;inset:0;width:100%;height:100%;display:block}
   <section class="scene on" id="s1">
     <div class="orn">2026 → 2027</div>
     <div class="heartwrap">
-      <img class="hero-flank l" src="assets/hero_left.png" alt="奶家族谱左队">
-      <img class="hero-flank r" src="assets/hero_right.png" alt="奶家族谱右队">
-      <div class="bigheart"><img src="assets/naiwa_heart.png" alt="奶蛙捧爱心"></div>
+      <img class="hero-flank l" src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/hero_left.png" alt="奶家族谱左队">
+      <img class="hero-flank r" src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/hero_right.png" alt="奶家族谱右队">
+      <div class="bigheart"><img src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/naiwa_heart.png" alt="奶蛙捧爱心"></div>
     </div>
     <h1 class="q1 grad">夏雨轩，你愿意陪我<br>一起跨年吗？</h1>
     <p class="sub">把这一年最后的温柔，留给我</p>
@@ -240,7 +240,7 @@ canvas#bg{position:absolute;inset:0;width:100%;height:100%;display:block}
     <button class="btn" id="yes" type="button">同 意</button>
     <button class="no" id="no" type="button">再想想</button>
     <div class="nw-tease" id="nwTease">
-      <img src="assets/nw_full.png" alt="奶蛙">
+      <img src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/nw_full.png" alt="奶蛙">
       <span class="tx" id="nwTeaseTx">再想就过分了嗷！</span>
     </div>
   </section>
@@ -266,7 +266,7 @@ canvas#bg{position:absolute;inset:0;width:100%;height:100%;display:block}
   <!-- ===== 第一次「再想想」的委屈奶蛙 ===== -->
   <div id="sadNw" role="dialog" aria-label="委屈蹲着的奶蛙">
     <div class="sad-in">
-      <img src="assets/sad_nw.png" alt="蹲着抱膝委屈的奶蛙">
+      <img src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/sad_nw.png" alt="蹲着抱膝委屈的奶蛙">
       <div class="sad-tx">再想想……真的不陪我跨年吗？</div>
     </div>
   </div>
@@ -289,11 +289,11 @@ canvas#bg{position:absolute;inset:0;width:100%;height:100%;display:block}
   <!-- ===== 奶蛙抽象挂件 ===== -->
   <div id="nwChaos"></div>
   <button class="nw-pendant" id="nwPendant" type="button" title="点一下奶蛙">
-    <span class="nw-avatar"><img src="assets/nw_full.png" alt="奶蛙"></span>
+    <span class="nw-avatar"><img src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/nw_full.png" alt="奶蛙"></span>
     <span class="nw-tag" id="nwTag">抽象奶蛙 · 点我</span>
   </button>
   <div class="nw-bubble" id="nwBubble">
-    <span class="nw-face"><img src="assets/nw_face.png" alt="奶蛙脸"></span>
+    <span class="nw-face"><img src="https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/nw_face.png" alt="奶蛙脸"></span>
     <span id="nwBubbleTx">蛙趣～</span>
   </div>
   <div class="nw-toast" id="nwToast"></div>
@@ -307,16 +307,16 @@ canvas#bg{position:absolute;inset:0;width:100%;height:100%;display:block}
   var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2);
 
   /* 奶蛙彩蛋资源与状态 */
-  var NW_SRC='assets/nw_full.png';
+  var NW_SRC='https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/nw_full.png';
   var nwImg=new Image(); nwImg.src=NW_SRC;
   /* 奶家族谱随机形象图集（14 只，已排除豆奶）：每帧 [x,y,w,h] */
   var nwAtlas=new Image();
-  nwAtlas.src='assets/nw_atlas.png';
+  nwAtlas.src='https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/nw_atlas.png';
   var NW_FR=[[32,10,176,219],[267,9,186,221],[510,8,179,224],[751,13,178,213],[34,248,172,224],[302,248,116,224],[511,248,178,224],[749,248,182,224],[25,488,190,224],[301,488,118,224],[509,488,181,224],[730,500,220,200],[45,737,150,205],[248,736,224,208]];
   var nwMode=false, nwPicked=false, nwFl=[], curScene='s1';
   /* 奶家族谱捧爱心全员图集（14 只，已排除豆奶）：页面背景随机漂浮用 */
   var nwHAtlas=new Image();
-  nwHAtlas.src='assets/hearts_atlas.png';
+  nwHAtlas.src='https://raw.githubusercontent.com/jianinnnn-code/naiwa-report/main/assets/hearts_atlas.png';
   var NW_HF=[[51,6,138,228],[260,6,199,228],[509,6,181,228],[744,6,192,228],[25,246,189,228],[289,246,141,228],[506,246,188,228],[744,246,192,228],[19,486,201,228],[278,486,163,228],[486,516,228,168],[726,494,228,211],[43,726,154,228],[256,726,208,228]];
   var hfFl=[];
 
